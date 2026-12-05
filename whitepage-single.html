@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>St. Louis Food Guide — Where the city eats</title>
+<meta name="description" content="A local guide to the best barbecue, food halls and game-day spots in St. Louis, Missouri.">
+<style>
+:root{
+  --ink:#16130f; --muted:#6b625a; --paper:#fbf8f3; --line:#e4dbcd;
+  --accent:#8c2f22; --accent-ink:#fff8f2;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--paper); color:var(--ink);
+  font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.nav{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:5}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{font-weight:800;letter-spacing:-.02em;font-size:18px;color:var(--ink)}
+.brand span{color:var(--accent)}
+.nav nav{display:flex;gap:18px;flex-wrap:wrap}
+.nav nav a{color:var(--muted);font-size:14px;font-weight:600}
+.nav nav a:hover{color:var(--ink);text-decoration:none}
+
+.hero{padding:72px 0 56px;border-bottom:1px solid var(--line)}
+.kicker{text-transform:uppercase;letter-spacing:.14em;font-size:11px;font-weight:700;color:var(--accent);margin:0 0 14px}
+.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.08;letter-spacing:-.03em;margin:0 0 18px;max-width:14ch}
+.lead{font-size:18px;color:var(--muted);max-width:52ch;margin:0}
+
+main{padding:56px 0 72px}
+h2{font-size:26px;letter-spacing:-.02em;margin:0 0 22px}
+h3{margin:0 0 6px;font-size:19px;letter-spacing:-.01em}
+section+section{margin-top:64px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.card .tag{margin:0;font-size:11px;text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:var(--accent)}
+.card a{margin-top:auto;font-weight:700;font-size:14px}
+
+.prose{max-width:66ch}
+.prose p{margin:0 0 16px;color:#39322c}
+
+.foot{border-top:1px solid var(--line);padding:28px 0 48px}
+.foot p{margin:0 0 6px;color:var(--muted);font-size:13px}
+
+@media (max-width:620px){
+  .hero{padding:52px 0 40px}
+  .nav .wrap{height:auto;padding-top:14px;padding-bottom:14px;flex-direction:column;align-items:flex-start}
+}
+
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/">STL<span>FoodGuide</span></a>
+    <nav>
+      <a href="#places">Places</a>
+      <a href="#about">About</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#terms">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">St. Louis, Missouri</p>
+    <h1>Where the city actually eats</h1>
+    <p class="lead">Barbecue pits, food halls and the best seat for game day — picked by people who live here.</p>
+  </div>
+</section>
+
+<main class="wrap">
+  <section id="places">
+    <h2>Our picks</h2>
+    <div class="grid">
+
+      <article class="card">
+        <h3>Ballpark Village</h3>
+        <p class="tag">Downtown · Game day</p>
+        <p>The square next to the ballpark: big screens, live music and a dozen kitchens around one plaza. The place to watch the game with a plate in your hand.</p>
+        <a href="https://www.stlballparkvillage.com/" rel="noopener">Visit website →</a>
+      </article>
+
+      <article class="card">
+        <h3>Bogart's Smokehouse</h3>
+        <p class="tag">Soulard · Barbecue</p>
+        <p>A tiny counter with a big reputation. Ribs, brisket and burnt ends that sell out before the afternoon is over. Get there early.</p>
+        <a href="https://www.bogartssmokehouse.com/" rel="noopener">Visit website →</a>
+      </article>
+
+      <article class="card">
+        <h3>Sugarfire Smoke House</h3>
+        <p class="tag">Midtown · Barbecue</p>
+        <p>Fast, loud and generous. House-smoked meats, six sauces on the table and a line that moves quicker than it looks.</p>
+        <a href="https://www.sugarfiresmokehouse.com/" rel="noopener">Visit website →</a>
+      </article>
+
+      <article class="card">
+        <h3>City Foundry STL</h3>
+        <p class="tag">Midtown · Food hall</p>
+        <p>An old foundry turned food hall: a dozen stalls, a bar, and something for the picky one in the group. Good for groups and rainy days.</p>
+        <a href="https://www.cityfoundrystl.com/" rel="noopener">Visit website →</a>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="about" class="prose">
+    <h2>About us</h2>
+    <p>St. Louis Food Guide is a small independent project run by two locals who eat out far too often. We write short, honest notes about the places we go back to — no paid placements, no rankings bought by anyone.</p>
+    <p>We started in 2023 with a list of barbecue spots worth the drive and grew from there. If a place changes its menu, closes or stops being good, we update the note.</p>
+    <p>Questions, corrections or a place we should try: <strong>hello@stl-foodguide.com</strong></p>
+  </section>
+
+<section id="privacy" class="prose"><h2>Privacy Policy</h2>
+  
+  <p>Last updated: 1 December 2026</p>
+
+  <h2>Who we are</h2>
+  <p>St. Louis Food Guide is an independent editorial website that publishes short reviews of restaurants and food venues in St. Louis, Missouri. You can reach us at <strong>hello@stl-foodguide.com</strong>.</p>
+
+  <h2>What we collect</h2>
+  <p>We do not ask you to create an account and we do not sell personal data. We collect:</p>
+  <p>· <strong>Usage data</strong>: pages viewed, approximate location derived from IP, browser and device type, referring website. Collected through our analytics provider.<br>
+  · <strong>Cookies</strong>: a small number of technical and analytics cookies, described below.<br>
+  · <strong>Messages you send us</strong>: if you email us, we keep the message and your address to reply.</p>
+
+  <h2>Cookies</h2>
+  <p>We use first-party cookies to remember basic preferences and third-party analytics cookies to count visits and understand which pages are useful. You can delete or block cookies in your browser settings; the site keeps working without them.</p>
+
+  <h2>Legal basis (EEA/UK)</h2>
+  <p>Where the GDPR or UK GDPR applies, we process usage data on the basis of our legitimate interest in measuring and improving the site, and message data on the basis of your request to be answered.</p>
+
+  <h2>How long we keep it</h2>
+  <p>Analytics data is kept in aggregate for up to 26 months. Emails are kept for as long as needed to handle the conversation.</p>
+
+  <h2>Sharing</h2>
+  <p>We share data only with the service providers that host the site and measure traffic. We do not sell or rent personal data to third parties.</p>
+
+  <h2>Your rights</h2>
+  <p>You can ask us for a copy of your data, ask us to correct or delete it, or object to processing by writing to <strong>hello@stl-foodguide.com</strong>. If you are in the EEA or the UK you may also complain to your local data protection authority.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, we update the date at the top of this page.</p>
+</section>
+<section id="terms" class="prose"><h2>Terms of Use</h2>
+  
+  <p>Last updated: 1 December 2026</p>
+
+  <h2>1. About this site</h2>
+  <p>St. Louis Food Guide is an independent editorial website. All opinions are our own. We are not affiliated with, endorsed by, or acting on behalf of any restaurant, venue or brand mentioned here.</p>
+
+  <h2>2. Content</h2>
+  <p>Texts and photographs on this site are published for information and entertainment. Opening hours, menus and prices change often: always check with the venue before visiting.</p>
+
+  <h2>3. External links</h2>
+  <p>We link to restaurants' own websites for convenience. We do not control those sites and are not responsible for their content, availability or policies.</p>
+
+  <h2>4. Intellectual property</h2>
+  <p>Unless stated otherwise, the texts on this site belong to St. Louis Food Guide. You may quote short excerpts with a link back to the page. Republishing full articles requires written permission.</p>
+
+  <h2>5. Liability</h2>
+  <p>The site is provided "as is". To the extent permitted by law, we are not liable for any loss arising from use of the site or from a visit to a venue mentioned on it.</p>
+
+  <h2>6. Contact</h2>
+  <p>Questions about these terms: <strong>hello@stl-foodguide.com</strong></p>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>© 2026 St. Louis Food Guide · Independent guide, not affiliated with the restaurants listed.</p>
+    <p><a href="#privacy">Privacy Policy</a> · <a href="#terms">Terms of Use</a></p>
+  </div>
+</footer>
+</body>
+</html>
